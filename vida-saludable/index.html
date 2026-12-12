@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vida Saludable · Atención Domiciliaria Integral en Pereira y Dosquebradas</title>
+  <meta name="description" content="Yenny Camelo, Auxiliar de Enfermería. Atención domiciliaria en Pereira y Dosquebradas: medicamentos, curaciones, sueroterapia, sonda vesical, retiro de puntos y signos vitales. Agenda por WhatsApp.">
+  <meta name="theme-color" content="#d6197a">
+  <link rel="icon" type="image/jpeg" href="assets/logo-icon.jpg">
+  <link rel="apple-touch-icon" href="assets/logo-icon.jpg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Vida Saludable · Atención Domiciliaria Integral">
+  <meta property="og:description" content="Cuidamos tu salud con profesionalismo y amor, en la comodidad de tu hogar. Pereira y Dosquebradas.">
+  <meta property="og:image" content="https://juanandresbaronbaron.github.io/vida-saludable/assets/flyer-servicios.jpg">
+  <meta property="og:url" content="https://juanandresbaronbaron.github.io/vida-saludable/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Vida Saludable – Atención Domiciliaria Integral",
+    "description": "Servicios de auxiliar de enfermería a domicilio en Pereira y Dosquebradas.",
+    "telephone": "+57 321 763 9400",
+    "areaServed": ["Pereira", "Dosquebradas"],
+    "image": "https://juanandresbaronbaron.github.io/vida-saludable/assets/logo.jpg",
+    "url": "https://juanandresbaronbaron.github.io/vida-saludable/"
+  }
+  </script>
+
+  <style>
+    :root{
+      --pink:#d6197a;
+      --pink-600:#b8125f;
+      --pink-100:#fde7f2;
+      --pink-50:#fff5fa;
+      --purple:#5b2a91;
+      --purple-700:#3f1a6b;
+      --purple-100:#efe6fa;
+      --ink:#2a1840;
+      --muted:#6b5f7a;
+      --line:#eedcea;
+      --white:#fff;
+      --grad:linear-gradient(135deg,var(--pink) 0%,#a3279a 55%,var(--purple) 100%);
+      --shadow:0 10px 30px rgba(91,42,145,.12);
+      --shadow-lg:0 24px 60px rgba(91,42,145,.18);
+      --radius:22px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:80px}
+    body{font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1140px,100% - 40px);margin-inline:auto}
+    .script{font-family:"Dancing Script",cursive;font-weight:700}
+    .serif{font-family:"Playfair Display",Georgia,serif}
+
+    /* Buttons */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:1rem;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;cursor:pointer;border:0;white-space:nowrap}
+    .btn svg{width:22px;height:22px;flex:none}
+    .btn-primary{background:var(--grad);color:#fff;box-shadow:0 12px 28px rgba(214,25,122,.35)}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(214,25,122,.45)}
+    .btn-ghost{background:#fff;color:var(--purple);border:2px solid var(--purple-100)}
+    .btn-ghost:hover{border-color:var(--purple);transform:translateY(-2px)}
+
+    /* Header */
+    .header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s, box-shadow .2s}
+    .header.scrolled{border-color:var(--line);box-shadow:0 4px 20px rgba(91,42,145,.06)}
+    .header .container{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+    .brand img{height:56px;width:auto;mix-blend-mode:multiply}
+    .nav{display:none;gap:28px;font-weight:500;font-size:.95rem;color:var(--muted)}
+    .nav a:hover{color:var(--pink)}
+    .header .btn{padding:11px 18px;font-size:.9rem}
+    .header .btn span.long{display:none}
+
+    /* Hero */
+    .hero{position:relative;background:
+      radial-gradient(900px 500px at 100% 0%,var(--pink-100) 0%,transparent 60%),
+      radial-gradient(700px 500px at 0% 100%,var(--purple-100) 0%,transparent 60%),
+      #fff;overflow:hidden}
+    .hero .container{display:grid;gap:28px;padding:36px 0 0}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--purple);padding:7px 14px;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 4px 14px rgba(91,42,145,.06)}
+    .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--pink)}
+    .hero h1{font-size:clamp(2.1rem,7vw,3.6rem);line-height:1.08;margin:18px 0 6px;font-weight:800;letter-spacing:-.02em;color:var(--purple-700)}
+    .hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero .tagline{font-size:clamp(1.7rem,6vw,2.4rem);color:var(--pink);line-height:1.2;margin:6px 0 14px}
+    .hero p.lead{color:var(--muted);font-size:1.05rem;max-width:34em}
+    .person{display:flex;align-items:center;gap:14px;margin:22px 0 26px;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);max-width:420px}
+    .person .avatar{width:48px;height:48px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:#fff;flex:none}
+    .person .avatar svg{width:26px;height:26px}
+    .person strong{display:block;font-family:"Playfair Display",serif;font-size:1.3rem;color:var(--pink);line-height:1.2}
+    .person small{display:block;color:var(--purple);font-weight:600;letter-spacing:.12em;font-size:.72rem;text-transform:uppercase}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+    .cta-row .btn{flex:1 1 220px}
+    .trust{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px;color:var(--muted);font-size:.9rem}
+    .trust span{display:inline-flex;align-items:center;gap:6px}
+    .trust svg{width:18px;height:18px;color:var(--pink)}
+    .hero-media{position:relative;justify-self:center;width:min(400px,100%);margin-bottom:28px}
+    .hero-media .frame{position:relative;border-radius:220px 220px 32px 32px;overflow:hidden;background:linear-gradient(180deg,#fff 0%,var(--pink-100) 55%,var(--purple-100) 100%);box-shadow:var(--shadow-lg);border:6px solid #fff;aspect-ratio:331/620}
+    .hero-media .frame img{width:100%;height:100%;object-fit:cover;object-position:center top;mix-blend-mode:multiply}
+    .hero-media .ring{position:absolute;inset:-14px;border-radius:234px 234px 44px 44px;border:2px dashed rgba(214,25,122,.25);pointer-events:none}
+    .float-card{position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow-lg);padding:12px 14px;display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:600;color:var(--purple-700)}
+    .float-card .ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--pink-100);color:var(--pink);flex:none}
+    .float-card .ic svg{width:20px;height:20px}
+    .float-card small{display:block;font-weight:500;color:var(--muted);font-size:.74rem}
+    .fc-1{left:-4%;top:22%}
+    .fc-2{right:-2%;bottom:18%}
+
+    /* Sections */
+    section{padding:72px 0}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 42px}
+    .pill{display:inline-block;background:var(--grad);color:#fff;padding:8px 22px;border-radius:999px;font-weight:700;letter-spacing:.08em;font-size:.82rem;text-transform:uppercase}
+    .section-head h2{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.15;margin:16px 0 10px;color:var(--purple-700);font-weight:700;letter-spacing:-.01em}
+    .section-head p{color:var(--muted)}
+    .heart-divider{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--pink);margin-top:10px}
+    .heart-divider::before,.heart-divider::after{content:"";height:1px;width:60px;background:linear-gradient(90deg,transparent,var(--pink))}
+    .heart-divider::after{transform:scaleX(-1)}
+    .heart-divider svg{width:14px;height:14px}
+
+    /* Services */
+    .services{background:linear-gradient(180deg,#fff 0%,var(--pink-50) 100%)}
+    .grid{display:grid;gap:18px}
+    .svc{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:0 6px 20px rgba(91,42,145,.06);transition:transform .25s ease,box-shadow .25s ease,border-color .25s;overflow:hidden}
+    .svc::after{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+    .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:transparent}
+    .svc:hover::after{transform:scaleX(1)}
+    .svc .icon{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid var(--pink-100);color:var(--pink);margin-bottom:16px;box-shadow:0 6px 16px rgba(214,25,122,.12)}
+    .svc:nth-child(even) .icon{color:var(--purple);border-color:var(--purple-100)}
+    .svc .icon svg{width:32px;height:32px}
+    .svc h3{font-size:1.12rem;color:var(--purple-700);line-height:1.35;margin-bottom:6px;font-weight:600}
+    .svc p{color:var(--muted);font-size:.94rem}
+    .note{display:flex;gap:10px;align-items:flex-start;margin:28px auto 0;max-width:760px;background:#fff;border:1px dashed var(--pink);border-radius:16px;padding:14px 18px;color:var(--muted);font-size:.9rem}
+    .note svg{width:20px;height:20px;color:var(--pink);flex:none;margin-top:2px}
+
+    /* Values */
+    .values .grid{grid-template-columns:repeat(2,1fr)}
+    .val{text-align:center;padding:22px 12px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}
+    .val .icon{width:70px;height:70px;margin:0 auto 12px;border-radius:22px;display:grid;place-items:center;background:var(--purple-100);color:var(--purple)}
+    .val:nth-child(2) .icon,.val:nth-child(4) .icon{background:var(--pink-100);color:var(--pink)}
+    .val .icon svg{width:36px;height:36px}
+    .val h3{font-size:.98rem;color:var(--purple-700);line-height:1.35;font-weight:600}
+
+    /* Steps */
+    .steps{background:var(--purple-700);background:linear-gradient(135deg,var(--purple-700) 0%,var(--purple) 60%,#8a2a8f 100%);color:#fff;position:relative;overflow:hidden}
+    .steps::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(214,25,122,.45),transparent 70%);right:-160px;top:-180px}
+    .steps .section-head h2{color:#fff}
+    .steps .section-head p{color:rgba(255,255,255,.8)}
+    .steps .pill{background:#fff;color:var(--pink)}
+    .step{position:relative;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:24px;backdrop-filter:blur(6px)}
+    .step .num{width:44px;height:44px;border-radius:50%;background:#fff;color:var(--pink);display:grid;place-items:center;font-weight:800;font-size:1.1rem;margin-bottom:12px}
+    .step h3{font-size:1.1rem;margin-bottom:4px}
+    .step p{color:rgba(255,255,255,.82);font-size:.94rem}
+    .steps .center{text-align:center;margin-top:34px;position:relative}
+    .steps .btn-primary{background:#fff;color:var(--pink);box-shadow:0 12px 28px rgba(0,0,0,.25)}
+
+    /* Coverage */
+    .coverage .wrap{display:grid;gap:22px;align-items:center}
+    .cities{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .city{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;text-align:center;box-shadow:var(--shadow)}
+    .city svg{width:34px;height:34px;color:var(--pink);margin:0 auto 8px}
+    .city:nth-child(2) svg{color:var(--purple)}
+    .city strong{display:block;font-size:1.2rem;color:var(--purple-700)}
+    .city small{color:var(--muted)}
+    .coverage h2{font-size:clamp(1.7rem,5vw,2.4rem);color:var(--purple-700);line-height:1.15;margin:14px 0 10px}
+    .coverage p{color:var(--muted)}
+
+    /* Contact */
+    .contact{background:linear-gradient(180deg,var(--pink-50) 0%,#fff 100%)}
+    .contact-card{display:grid;gap:26px;background:#fff;border-radius:28px;box-shadow:var(--shadow-lg);padding:30px 22px;border:1px solid var(--line);position:relative;overflow:hidden}
+    .contact-card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--grad)}
+    .contact-card h2{font-size:clamp(1.6rem,5vw,2.3rem);color:var(--purple-700);line-height:1.15}
+    .contact-card .script{color:var(--pink);font-size:1.6rem;display:block;margin-bottom:4px}
+    .contact-list{display:grid;gap:12px;margin:18px 0 24px}
+    .contact-list a,.contact-list div{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;border:1px solid var(--line);transition:border-color .2s,background .2s}
+    .contact-list a:hover{border-color:var(--pink);background:var(--pink-50)}
+    .contact-list .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--grad);flex:none}
+    .contact-list .ic svg{width:22px;height:22px}
+    .contact-list strong{display:block;font-size:1.05rem;color:var(--purple-700)}
+    .contact-list small{color:var(--muted);font-size:.82rem}
+    .flyer{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);cursor:zoom-in}
+    .flyer img{width:100%;height:auto}
+
+    /* Footer */
+    footer{background:var(--purple-700);color:rgba(255,255,255,.8);padding:40px 0 100px;text-align:center;font-size:.9rem}
+    footer .logo-chip{display:inline-block;background:#fff;border-radius:18px;padding:8px 14px;margin-bottom:14px}
+    footer .logo-chip img{height:54px;width:auto}
+    footer .script{color:#fff;font-size:1.5rem;display:block;margin-bottom:6px}
+    footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+    /* Floating WhatsApp */
+    .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.45);transition:transform .2s}
+    .wa-float:hover{transform:scale(1.07)}
+    .wa-float svg{width:34px;height:34px}
+    .wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2.2s infinite}
+    @keyframes ping{0%{transform:scale(1);opacity:.8}80%,100%{transform:scale(1.5);opacity:0}}
+
+    /* Lightbox */
+    .lightbox{position:fixed;inset:0;background:rgba(30,12,50,.86);display:none;align-items:center;justify-content:center;z-index:100;padding:20px;cursor:zoom-out}
+    .lightbox.open{display:flex}
+    .lightbox img{max-height:92vh;width:auto;border-radius:14px}
+
+    /* Reveal */
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.wa-float::after{animation:none}html{scroll-behavior:auto}}
+
+    /* Responsive */
+    @media (min-width:640px){
+      .services .grid{grid-template-columns:repeat(2,1fr)}
+      .steps .grid{grid-template-columns:repeat(3,1fr)}
+      .header .btn span.long{display:inline}
+      .header .btn span.short{display:none}
+    }
+    @media (min-width:900px){
+      .nav{display:flex}
+      .hero .container{grid-template-columns:1.1fr .9fr;align-items:center;padding:56px 0 0;gap:40px}
+      .hero-copy{padding-bottom:56px}
+      .hero-media{margin-bottom:56px}
+      .services .grid{grid-template-columns:repeat(3,1fr)}
+      .values .grid{grid-template-columns:repeat(4,1fr)}
+      .coverage .wrap{grid-template-columns:1fr 1fr;gap:56px}
+      .contact-card{grid-template-columns:1.1fr .9fr;padding:48px;align-items:center}
+      section{padding:96px 0}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.42 9.42 0 0 1-1.45-5.03c0-5.21 4.24-9.45 9.46-9.45 2.53 0 4.9.99 6.69 2.77a9.4 9.4 0 0 1 2.77 6.69c0 5.21-4.24 9.46-9.44 9.46zm8.05-17.5A11.32 11.32 0 0 0 12.04.66C5.77.66.67 5.76.66 12.03c0 2 .52 3.96 1.52 5.69L.57 23.6l6.02-1.58a11.33 11.33 0 0 0 5.44 1.39h.01c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04z"/></symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.4 6.6 11.8 6.9 12.1a.9.9 0 0 0 1.2 0c.3-.3 6.9-6.7 6.9-12.1A7.5 7.5 0 0 0 12 2zm0 10.4a2.9 2.9 0 1 1 0-5.8 2.9 2.9 0 0 1 0 5.8z"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></symbol>
+      <symbol id="i-syringe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3a1 1 0 0 1-1.4 0l-2.6-2.6a1 1 0 0 1 0-1.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></g></symbol>
+      <symbol id="i-bandage" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="7.5" width="21" height="9" rx="4.5" transform="rotate(-45 12 12)"/><path d="m9.5 9.5 5 5"/></g><g fill="currentColor"><circle cx="11" cy="12" r=".9"/><circle cx="12" cy="11" r=".9"/><circle cx="13" cy="12" r=".9"/><circle cx="12" cy="13" r=".9"/></g></symbol>
+      <symbol id="i-drip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8"/><path d="M9 2v1.5M15 2v1.5"/><rect x="7" y="3.5" width="10" height="9" rx="2.5"/><path d="M9.5 8h5"/><path d="M12 12.5v2.5"/><path d="M10.5 15h3l-.5 2h-2z"/><path d="M12 17v2.5a2 2 0 0 0 4 0V18"/></g></symbol>
+      <symbol id="i-bladder" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4c0 2 1 3 2 3.5M19 4c0 2-1 3-2 3.5"/><path d="M12 19c-4.5 0-7-3-7-6.5S7.5 7 12 7s7 2 7 5.5-2.5 6.5-7 6.5z"/><path d="M12 19v3"/></g></symbol>
+      <symbol id="i-scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.1 15.9 16 3M15.9 15.9 8 3"/></g></symbol>
+      <symbol id="i-pulse" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6a5 5 0 1 1 7.5 6.6z"/><path d="M3 12h4l2-3 3 6 2-3h7"/></g></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+      <symbol id="i-hands" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.5S8.5 9.4 8.5 7.2A2 2 0 0 1 12 6a2 2 0 0 1 3.5 1.2c0 2.2-3.5 4.3-3.5 4.3z"/><path d="M2 14l3.5 5.5c.6.9 1.6 1.5 2.7 1.5H11v-4l-3.4-3.4a1.4 1.4 0 0 0-2 2"/><path d="M22 14l-3.5 5.5c-.6.9-1.6 1.5-2.7 1.5H13v-4l3.4-3.4a1.4 1.4 0 0 1 2 2"/></g></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></g></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M12 18s-3-1.8-3-3.6a1.5 1.5 0 0 1 3-.6 1.5 1.5 0 0 1 3 .6c0 1.8-3 3.6-3 3.6z" fill="currentColor"/></g></symbol>
+      <symbol id="i-nurse" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/><path d="M12 17v3M10.5 18.5h3"/></g></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.01"/></g></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-6A8 8 0 1 1 21 12z"/></g></symbol>
+    </defs>
+  </svg>
+
+  <header class="header" id="top">
+    <div class="container">
+      <a href="#top" class="brand" aria-label="Vida Saludable, inicio">
+        <img src="assets/logo.jpg" alt="Vida Saludable – Atención Domiciliaria Integral" width="555" height="260">
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#por-que">Por qué elegirnos</a>
+        <a href="#cobertura">Cobertura</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn-primary js-wa" href="https://wa.me/573217639400" target="_blank" rel="noopener">
+        <svg><use href="#i-wa"/></svg><span class="short">Agendar</span><span class="long">Agenda tu cita</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" style="padding:0">
+      <div class="container">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot"></span>Atención domiciliaria integral</span>
+          <h1>Cuidado de enfermería <em>en la comodidad de tu hogar</em></h1>
+          <p class="tagline script">Una recarga de amor a tu cuerpo</p>
+          <p class="lead">Procedimientos seguros, con bioseguridad y un trato humano y personalizado. Te atendemos en Pereira y Dosquebradas, sin filas ni desplazamientos.</p>
+
+          <div class="person">
+            <div class="avatar"><svg><use href="#i-nurse"/></svg></div>
+            <div>
+              <strong>Yenny Camelo</strong>
+              <small>Auxiliar de Enfermería</small>
+            </div>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn btn-primary js-wa" href="https://wa.me/573217639400" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agenda tu cita por WhatsApp</a>
+            <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+          </div>
+
+          <div class="trust">
+            <span><svg><use href="#i-shield"/></svg>Bioseguridad</span>
+            <span><svg><use href="#i-clock"/></svg>Puntualidad</span>
+            <span><svg><use href="#i-pin"/></svg>Pereira · Dosquebradas</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="ring"></div>
+          <div class="frame"><img src="assets/enfermera.jpg" alt="Auxiliar de enfermería de Vida Saludable sosteniendo un corazón" width="331" height="685" fetchpriority="high"></div>
+          <div class="float-card fc-1"><span class="ic"><svg><use href="#i-home"/></svg></span><div>A domicilio<small>Vamos hasta tu casa</small></div></div>
+          <div class="float-card fc-2"><span class="ic"><svg><use href="#i-heart"/></svg></span><div>Atención humana<small>y personalizada</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="services" id="servicios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="pill">Nuestros servicios</span>
+          <h2>Cuidados profesionales, donde más los necesitas</h2>
+          <p>Llevamos a tu hogar los procedimientos de enfermería más frecuentes, con los cuidados y la higiene que tu salud merece.</p>
+          <div class="heart-divider"><svg><use href="#i-heart"/></svg></div>
+        </div>
+
+        <div class="grid">
+          <article class="svc reveal">
+            <div class="icon"><svg><use href="#i-syringe"/></svg></div>
+            <h3>Administración de medicamentos</h3>
+            <p>Aplicación de medicamentos intramusculares y endovenosos según indicación médica.</p>
+          </article>
+          <article class="svc reveal">
+            <div class="icon"><svg><use href="#i-bandage"/></svg></div>
+            <h3>Curaciones de heridas</h3>
+            <p>Curaciones de heridas de baja y mediana complejidad.</p>
+          </article>
+          <article class="svc reveal">
+            <div class="icon"><svg><use href="#i-drip"/></svg></div>
+            <h3>Sueroterapia y bienestar</h3>
+            <p>Sueroterapia en casa, cómoda y con todas las medidas de bioseguridad.</p>
+          </article>
+          <article class="svc reveal">
+            <div class="icon"><svg><use href="#i-bladder"/></svg></div>
+            <h3>Cambio de sonda vesical</h3>
+            <p>Cambio de sonda vesical en tu domicilio, con técnica segura y respeto por tu privacidad.</p>
+          </article>
+          <article class="svc reveal">
+            <div class="icon"><svg><use href="#i-scissors"/></svg></div>
+            <h3>Retiro de puntos</h3>
+            <p>Retiro de puntos de sutura sin que tengas que salir de casa.</p>
+          </article>
+          <article class="svc reveal">
+            <div class="icon"><svg><use href="#i-pulse"/></svg></div>
+            <h3>Toma de signos vitales</h3>
+            <p>Control de signos vitales para hacer seguimiento a tu salud.</p>
+          </article>
+        </div>
+
+        <div class="note reveal">
+          <svg><use href="#i-info"/></svg>
+          <span>Los medicamentos se administran únicamente según indicación médica. Escríbenos por WhatsApp para coordinar tu servicio.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ -->
+    <section class="values" id="por-que">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="pill">Por qué elegirnos</span>
+          <h2>Cuidamos tu salud con <span class="script" style="color:var(--pink);font-size:1.15em">profesionalismo y amor</span></h2>
+          <div class="heart-divider"><svg><use href="#i-heart"/></svg></div>
+        </div>
+        <div class="grid">
+          <div class="val reveal"><div class="icon"><svg><use href="#i-shield"/></svg></div><h3>Procedimientos seguros con bioseguridad</h3></div>
+          <div class="val reveal"><div class="icon"><svg><use href="#i-hands"/></svg></div><h3>Atención humana y personalizada</h3></div>
+          <div class="val reveal"><div class="icon"><svg><use href="#i-clock"/></svg></div><h3>Puntualidad y compromiso</h3></div>
+          <div class="val reveal"><div class="icon"><svg><use href="#i-home"/></svg></div><h3>Atención en la comodidad de tu hogar</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO AGENDAR -->
+    <section class="steps">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="pill">Agenda en 3 pasos</span>
+          <h2>Pedir tu cita es muy fácil</h2>
+          <p>Todo se coordina directamente por WhatsApp.</p>
+        </div>
+        <div class="grid">
+          <div class="step reveal"><div class="num">1</div><h3>Escríbenos</h3><p>Envíanos un mensaje por WhatsApp al 321 763 9400.</p></div>
+          <div class="step reveal"><div class="num">2</div><h3>Cuéntanos qué necesitas</h3><p>Indícanos el servicio, tu barrio y el horario que prefieres.</p></div>
+          <div class="step reveal"><div class="num">3</div><h3>Te visitamos</h3><p>Confirmamos tu cita y llegamos a tu hogar en Pereira o Dosquebradas.</p></div>
+        </div>
+        <div class="center">
+          <a class="btn btn-primary js-wa" href="https://wa.me/573217639400" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COBERTURA -->
+    <section class="coverage" id="cobertura">
+      <div class="container wrap">
+        <div class="reveal">
+          <span class="pill">Cobertura</span>
+          <h2>Llegamos hasta tu puerta</h2>
+          <p>Prestamos nuestros servicios de atención domiciliaria en Pereira y Dosquebradas, para que tú o tu familiar reciban el cuidado que necesitan sin salir de casa.</p>
+        </div>
+        <div class="cities reveal">
+          <div class="city"><svg><use href="#i-pin"/></svg><strong>Pereira</strong><small>Risaralda</small></div>
+          <div class="city"><svg><use href="#i-pin"/></svg><strong>Dosquebradas</strong><small>Risaralda</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <span class="script">Una recarga de amor a tu cuerpo</span>
+            <h2>Agenda tu cita hoy</h2>
+            <div class="contact-list">
+              <a class="js-wa" href="https://wa.me/573217639400" target="_blank" rel="noopener">
+                <span class="ic"><svg><use href="#i-wa"/></svg></span>
+                <span><strong>321 763 9400</strong><small>WhatsApp · Agenda tu cita</small></span>
+              </a>
+              <a href="https://www.instagram.com/vidasaludable/" target="_blank" rel="noopener">
+                <span class="ic"><svg><use href="#i-ig"/></svg></span>
+                <span><strong>@vidasaludable</strong><small>Síguenos en Instagram</small></span>
+              </a>
+              <div>
+                <span class="ic"><svg><use href="#i-pin"/></svg></span>
+                <span><strong>Pereira · Dosquebradas</strong><small>Cobertura</small></span>
+              </div>
+            </div>
+            <a class="btn btn-primary js-wa" href="https://wa.me/573217639400" target="_blank" rel="noopener" style="width:100%"><svg><use href="#i-wa"/></svg>Agenda tu cita por WhatsApp</a>
+          </div>
+          <figure class="flyer" id="flyer" title="Ver en grande">
+            <img src="assets/flyer-servicios.jpg" alt="Folleto de Vida Saludable con los servicios de Yenny Camelo, Auxiliar de Enfermería" loading="lazy" width="1280" height="781">
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="logo-chip"><img src="assets/logo.jpg" alt="Vida Saludable" loading="lazy"></div>
+      <span class="script">Cuidamos tu salud con profesionalismo y amor</span>
+      <p>Yenny Camelo · Auxiliar de Enfermería · Atención Domiciliaria Integral</p>
+      <p>Pereira · Dosquebradas · <a class="js-wa" href="https://wa.me/573217639400" target="_blank" rel="noopener">WhatsApp 321 763 9400</a></p>
+      <p style="margin-top:14px;opacity:.7">© <span id="y">2026</span> Vida Saludable</p>
+    </div>
+  </footer>
+
+  <a class="wa-float js-wa" href="https://wa.me/573217639400" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Folleto ampliado"><img src="assets/flyer-servicios.jpg" alt="Folleto de servicios ampliado"></div>
+
+  <script>
+    // WhatsApp prefilled message
+    var msg = encodeURIComponent('Hola Yenny, quiero agendar una cita de atención domiciliaria con Vida Saludable.');
+    document.querySelectorAll('.js-wa').forEach(function(a){ a.href = 'https://wa.me/573217639400?text=' + msg; });
+
+    // Header shadow on scroll
+    var header = document.querySelector('.header');
+    window.addEventListener('scroll', function(){ header.classList.toggle('scrolled', window.scrollY > 8); }, {passive:true});
+
+    // Reveal on scroll
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+      document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+    } else {
+      document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+    }
+
+    // Flyer lightbox
+    var lb = document.getElementById('lightbox');
+    document.getElementById('flyer').addEventListener('click', function(){ lb.classList.add('open'); });
+    lb.addEventListener('click', function(){ lb.classList.remove('open'); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') lb.classList.remove('open'); });
+
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
